@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "name": "Terrafine HDMR Gypsum Plaster",
+    "description": "High-quality gypsum plaster for superior finish and durability. Ideal for both interior and exterior applications."
+  },
+  {
+    "id": 2,
+    "name": "Homesure Wallplast Gypsum Plaster",
+    "description": "Premium wall plaster solution for residential applications. Provides smooth finish and excellent adhesion."
+  },
+  {
+    "id": 3,
+    "name": "Gyproc Xpert+",
+    "description": "Advanced gypsum plaster with enhanced performance characteristics. Perfect for professional construction projects."
+  },
+  {
+    "id": 4,
+    "name": "Gyproc Elite 100",
+    "description": "Elite grade gypsum plaster for premium construction projects. Delivers exceptional quality and finish."
+  },
+  {
+    "id": 5,
+    "name": "Gyproc Elite MR",
+    "description": "Moisture-resistant elite gypsum plaster for challenging environments. Ideal for areas with high humidity."
+  }
+]
+
